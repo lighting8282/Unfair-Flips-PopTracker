@@ -13,8 +13,7 @@
                 "item_height": 56,
                 "item_width": 56,
                 "rows": [
-                    ["progressivefairness", "headsplus", "flipplus"],
-                    ["comboplus", "coinplus", "autoflipplus"]
+                    ["progressivefairness", "headsplus", "flipplus", "comboplus", "coinplus", "autoflipplus"]
                 ]
             }
         ]

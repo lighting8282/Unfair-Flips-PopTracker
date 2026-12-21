@@ -82,7 +82,6 @@ function ResetProgOverlays(slot_data)
     ComputeProgMax(slot_data)
     for _, code in pairs(PROG_ID_TO_CODE) do
         PROG_COUNT[code] = 0
-        UpdateProgOverlay(code)
     end
 end
 
@@ -349,13 +348,11 @@ function onItem(index, item_id, item_name, player_number)
             traps_obj.Active = true
         end
     end
-    -- Progression items: bump the received count and refresh the "received / max" overlay
+    -- Progression items: bump the received count used by the access logic
+    -- (the item's own consumable count is what's displayed)
     if PROG_ID_TO_CODE[item_id] then
         local code = PROG_ID_TO_CODE[item_id]
         PROG_COUNT[code] = (PROG_COUNT[code] or 0) + 1
-        UpdateProgOverlay(code)
-        -- toggles only fire a state change on the first copy; force a refresh so
-        -- streak access logic re-evaluates as counts climb
         ForceUpdate()
     end
 end

@@ -13,8 +13,6 @@
                 "children": [
                     {
                         "name": "Purchase 1",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -25,7 +23,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 64,
                                 "y": 168,
                                 "size": 22
@@ -34,8 +32,6 @@
                     },
                     {
                         "name": "Purchase 2",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -46,7 +42,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 91,
                                 "y": 168,
                                 "size": 22
@@ -55,8 +51,6 @@
                     },
                     {
                         "name": "Purchase 3",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -67,7 +61,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 118,
                                 "y": 168,
                                 "size": 22
@@ -76,8 +70,6 @@
                     },
                     {
                         "name": "Purchase 4",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -88,7 +80,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 145,
                                 "y": 168,
                                 "size": 22
@@ -97,8 +89,6 @@
                     },
                     {
                         "name": "Purchase 5",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -109,7 +99,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 172,
                                 "y": 168,
                                 "size": 22
@@ -118,8 +108,6 @@
                     },
                     {
                         "name": "Purchase 6",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -130,7 +118,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 199,
                                 "y": 168,
                                 "size": 22
@@ -139,8 +127,6 @@
                     },
                     {
                         "name": "Purchase 7",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -151,7 +137,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 226,
                                 "y": 168,
                                 "size": 22
@@ -160,8 +146,6 @@
                     },
                     {
                         "name": "Purchase 8",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -172,7 +156,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 253,
                                 "y": 168,
                                 "size": 22
@@ -181,8 +165,6 @@
                     },
                     {
                         "name": "Purchase 9",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -193,7 +175,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 280,
                                 "y": 168,
                                 "size": 22
@@ -202,8 +184,6 @@
                     },
                     {
                         "name": "Purchase 10",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -214,7 +194,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 307,
                                 "y": 168,
                                 "size": 22
@@ -223,8 +203,6 @@
                     },
                     {
                         "name": "Purchase 11",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -235,7 +213,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 334,
                                 "y": 168,
                                 "size": 22
@@ -244,8 +222,6 @@
                     },
                     {
                         "name": "Purchase 12",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -256,7 +232,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 361,
                                 "y": 168,
                                 "size": 22
@@ -265,8 +241,6 @@
                     },
                     {
                         "name": "Purchase 13",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -277,7 +251,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 388,
                                 "y": 168,
                                 "size": 22
@@ -286,8 +260,6 @@
                     },
                     {
                         "name": "Purchase 14",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -298,7 +270,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 415,
                                 "y": 168,
                                 "size": 22
@@ -307,8 +279,6 @@
                     },
                     {
                         "name": "Purchase 15",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -319,7 +289,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 442,
                                 "y": 168,
                                 "size": 22
@@ -328,8 +298,6 @@
                     },
                     {
                         "name": "Purchase 16",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -340,7 +308,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 469,
                                 "y": 168,
                                 "size": 22
@@ -349,8 +317,6 @@
                     },
                     {
                         "name": "Purchase 17",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -361,7 +327,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 496,
                                 "y": 168,
                                 "size": 22
@@ -370,8 +336,6 @@
                     },
                     {
                         "name": "Purchase 18",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -382,7 +346,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 523,
                                 "y": 168,
                                 "size": 22
@@ -391,8 +355,6 @@
                     },
                     {
                         "name": "Purchase 19",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -403,7 +365,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 550,
                                 "y": 168,
                                 "size": 22
@@ -412,8 +374,6 @@
                     },
                     {
                         "name": "Purchase 20",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -424,7 +384,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 577,
                                 "y": 168,
                                 "size": 22
@@ -433,8 +393,6 @@
                     },
                     {
                         "name": "Purchase 21",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -445,7 +403,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 604,
                                 "y": 168,
                                 "size": 22
@@ -454,8 +412,6 @@
                     },
                     {
                         "name": "Purchase 22",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -466,7 +422,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 631,
                                 "y": 168,
                                 "size": 22
@@ -475,8 +431,6 @@
                     },
                     {
                         "name": "Purchase 23",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -487,7 +441,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 658,
                                 "y": 168,
                                 "size": 22
@@ -496,8 +450,6 @@
                     },
                     {
                         "name": "Purchase 24",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -508,7 +460,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 685,
                                 "y": 168,
                                 "size": 22
@@ -517,8 +469,6 @@
                     },
                     {
                         "name": "Purchase 25",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -529,7 +479,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 712,
                                 "y": 168,
                                 "size": 22
@@ -538,8 +488,6 @@
                     },
                     {
                         "name": "Purchase 26",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -550,7 +498,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 739,
                                 "y": 168,
                                 "size": 22
@@ -559,8 +507,6 @@
                     },
                     {
                         "name": "Purchase 27",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -571,7 +517,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 766,
                                 "y": 168,
                                 "size": 22
@@ -580,8 +526,6 @@
                     },
                     {
                         "name": "Purchase 28",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -592,7 +536,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 793,
                                 "y": 168,
                                 "size": 22
@@ -601,8 +545,6 @@
                     },
                     {
                         "name": "Purchase 29",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -613,7 +555,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 820,
                                 "y": 168,
                                 "size": 22
@@ -622,8 +564,6 @@
                     },
                     {
                         "name": "Purchase 30",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -634,7 +574,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 847,
                                 "y": 168,
                                 "size": 22
@@ -643,8 +583,6 @@
                     },
                     {
                         "name": "Purchase 31",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -655,7 +593,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 874,
                                 "y": 168,
                                 "size": 22
@@ -664,8 +602,6 @@
                     },
                     {
                         "name": "Purchase 32",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -676,7 +612,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 901,
                                 "y": 168,
                                 "size": 22
@@ -693,8 +629,6 @@
                 "children": [
                     {
                         "name": "Purchase 1",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -705,7 +639,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 64,
                                 "y": 261,
                                 "size": 22
@@ -714,8 +648,6 @@
                     },
                     {
                         "name": "Purchase 2",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -726,7 +658,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 91,
                                 "y": 261,
                                 "size": 22
@@ -735,8 +667,6 @@
                     },
                     {
                         "name": "Purchase 3",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -747,7 +677,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 118,
                                 "y": 261,
                                 "size": 22
@@ -756,8 +686,6 @@
                     },
                     {
                         "name": "Purchase 4",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -768,7 +696,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 145,
                                 "y": 261,
                                 "size": 22
@@ -777,8 +705,6 @@
                     },
                     {
                         "name": "Purchase 5",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -789,7 +715,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 172,
                                 "y": 261,
                                 "size": 22
@@ -798,8 +724,6 @@
                     },
                     {
                         "name": "Purchase 6",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -810,7 +734,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 199,
                                 "y": 261,
                                 "size": 22
@@ -819,8 +743,6 @@
                     },
                     {
                         "name": "Purchase 7",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -831,7 +753,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 226,
                                 "y": 261,
                                 "size": 22
@@ -840,8 +762,6 @@
                     },
                     {
                         "name": "Purchase 8",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -852,7 +772,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 253,
                                 "y": 261,
                                 "size": 22
@@ -861,8 +781,6 @@
                     },
                     {
                         "name": "Purchase 9",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -873,7 +791,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 280,
                                 "y": 261,
                                 "size": 22
@@ -882,8 +800,6 @@
                     },
                     {
                         "name": "Purchase 10",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -894,7 +810,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 307,
                                 "y": 261,
                                 "size": 22
@@ -903,8 +819,6 @@
                     },
                     {
                         "name": "Purchase 11",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -915,7 +829,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 334,
                                 "y": 261,
                                 "size": 22
@@ -924,8 +838,6 @@
                     },
                     {
                         "name": "Purchase 12",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -936,7 +848,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 361,
                                 "y": 261,
                                 "size": 22
@@ -945,8 +857,6 @@
                     },
                     {
                         "name": "Purchase 13",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -957,7 +867,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 388,
                                 "y": 261,
                                 "size": 22
@@ -966,8 +876,6 @@
                     },
                     {
                         "name": "Purchase 14",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -978,7 +886,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 415,
                                 "y": 261,
                                 "size": 22
@@ -987,8 +895,6 @@
                     },
                     {
                         "name": "Purchase 15",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -999,7 +905,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 442,
                                 "y": 261,
                                 "size": 22
@@ -1008,8 +914,6 @@
                     },
                     {
                         "name": "Purchase 16",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1020,7 +924,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 469,
                                 "y": 261,
                                 "size": 22
@@ -1029,8 +933,6 @@
                     },
                     {
                         "name": "Purchase 17",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1041,7 +943,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 496,
                                 "y": 261,
                                 "size": 22
@@ -1050,8 +952,6 @@
                     },
                     {
                         "name": "Purchase 18",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1062,7 +962,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 523,
                                 "y": 261,
                                 "size": 22
@@ -1071,8 +971,6 @@
                     },
                     {
                         "name": "Purchase 19",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1083,7 +981,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 550,
                                 "y": 261,
                                 "size": 22
@@ -1092,8 +990,6 @@
                     },
                     {
                         "name": "Purchase 20",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1104,7 +1000,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 577,
                                 "y": 261,
                                 "size": 22
@@ -1113,8 +1009,6 @@
                     },
                     {
                         "name": "Purchase 21",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1125,7 +1019,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 604,
                                 "y": 261,
                                 "size": 22
@@ -1134,8 +1028,6 @@
                     },
                     {
                         "name": "Purchase 22",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1146,7 +1038,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 631,
                                 "y": 261,
                                 "size": 22
@@ -1155,8 +1047,6 @@
                     },
                     {
                         "name": "Purchase 23",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1167,7 +1057,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 658,
                                 "y": 261,
                                 "size": 22
@@ -1176,8 +1066,6 @@
                     },
                     {
                         "name": "Purchase 24",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1188,7 +1076,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 685,
                                 "y": 261,
                                 "size": 22
@@ -1197,8 +1085,6 @@
                     },
                     {
                         "name": "Purchase 25",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1209,7 +1095,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 712,
                                 "y": 261,
                                 "size": 22
@@ -1218,8 +1104,6 @@
                     },
                     {
                         "name": "Purchase 26",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1230,7 +1114,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 739,
                                 "y": 261,
                                 "size": 22
@@ -1239,8 +1123,6 @@
                     },
                     {
                         "name": "Purchase 27",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1251,7 +1133,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 766,
                                 "y": 261,
                                 "size": 22
@@ -1260,8 +1142,6 @@
                     },
                     {
                         "name": "Purchase 28",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1272,7 +1152,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 793,
                                 "y": 261,
                                 "size": 22
@@ -1281,8 +1161,6 @@
                     },
                     {
                         "name": "Purchase 29",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1293,7 +1171,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 820,
                                 "y": 261,
                                 "size": 22
@@ -1302,8 +1180,6 @@
                     },
                     {
                         "name": "Purchase 30",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1314,7 +1190,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 847,
                                 "y": 261,
                                 "size": 22
@@ -1323,8 +1199,6 @@
                     },
                     {
                         "name": "Purchase 31",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1335,7 +1209,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 874,
                                 "y": 261,
                                 "size": 22
@@ -1344,8 +1218,6 @@
                     },
                     {
                         "name": "Purchase 32",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1356,7 +1228,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 901,
                                 "y": 261,
                                 "size": 22
@@ -1373,8 +1245,6 @@
                 "children": [
                     {
                         "name": "Purchase 1",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1385,7 +1255,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 64,
                                 "y": 354,
                                 "size": 22
@@ -1394,8 +1264,6 @@
                     },
                     {
                         "name": "Purchase 2",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1406,7 +1274,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 91,
                                 "y": 354,
                                 "size": 22
@@ -1415,8 +1283,6 @@
                     },
                     {
                         "name": "Purchase 3",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1427,7 +1293,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 118,
                                 "y": 354,
                                 "size": 22
@@ -1436,8 +1302,6 @@
                     },
                     {
                         "name": "Purchase 4",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1448,7 +1312,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 145,
                                 "y": 354,
                                 "size": 22
@@ -1457,8 +1321,6 @@
                     },
                     {
                         "name": "Purchase 5",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1469,7 +1331,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 172,
                                 "y": 354,
                                 "size": 22
@@ -1478,8 +1340,6 @@
                     },
                     {
                         "name": "Purchase 6",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1490,7 +1350,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 199,
                                 "y": 354,
                                 "size": 22
@@ -1499,8 +1359,6 @@
                     },
                     {
                         "name": "Purchase 7",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1511,7 +1369,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 226,
                                 "y": 354,
                                 "size": 22
@@ -1520,8 +1378,6 @@
                     },
                     {
                         "name": "Purchase 8",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1532,7 +1388,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 253,
                                 "y": 354,
                                 "size": 22
@@ -1541,8 +1397,6 @@
                     },
                     {
                         "name": "Purchase 9",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1553,7 +1407,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 280,
                                 "y": 354,
                                 "size": 22
@@ -1562,8 +1416,6 @@
                     },
                     {
                         "name": "Purchase 10",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1574,7 +1426,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 307,
                                 "y": 354,
                                 "size": 22
@@ -1583,8 +1435,6 @@
                     },
                     {
                         "name": "Purchase 11",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1595,7 +1445,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 334,
                                 "y": 354,
                                 "size": 22
@@ -1604,8 +1454,6 @@
                     },
                     {
                         "name": "Purchase 12",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1616,7 +1464,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 361,
                                 "y": 354,
                                 "size": 22
@@ -1625,8 +1473,6 @@
                     },
                     {
                         "name": "Purchase 13",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1637,7 +1483,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 388,
                                 "y": 354,
                                 "size": 22
@@ -1646,8 +1492,6 @@
                     },
                     {
                         "name": "Purchase 14",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1658,7 +1502,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 415,
                                 "y": 354,
                                 "size": 22
@@ -1667,8 +1511,6 @@
                     },
                     {
                         "name": "Purchase 15",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1679,7 +1521,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 442,
                                 "y": 354,
                                 "size": 22
@@ -1688,8 +1530,6 @@
                     },
                     {
                         "name": "Purchase 16",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1700,7 +1540,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 469,
                                 "y": 354,
                                 "size": 22
@@ -1709,8 +1549,6 @@
                     },
                     {
                         "name": "Purchase 17",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1721,7 +1559,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 496,
                                 "y": 354,
                                 "size": 22
@@ -1730,8 +1568,6 @@
                     },
                     {
                         "name": "Purchase 18",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1742,7 +1578,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 523,
                                 "y": 354,
                                 "size": 22
@@ -1751,8 +1587,6 @@
                     },
                     {
                         "name": "Purchase 19",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1763,7 +1597,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 550,
                                 "y": 354,
                                 "size": 22
@@ -1772,8 +1606,6 @@
                     },
                     {
                         "name": "Purchase 20",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1784,7 +1616,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 577,
                                 "y": 354,
                                 "size": 22
@@ -1793,8 +1625,6 @@
                     },
                     {
                         "name": "Purchase 21",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1805,7 +1635,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 604,
                                 "y": 354,
                                 "size": 22
@@ -1814,8 +1644,6 @@
                     },
                     {
                         "name": "Purchase 22",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1826,7 +1654,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 631,
                                 "y": 354,
                                 "size": 22
@@ -1835,8 +1663,6 @@
                     },
                     {
                         "name": "Purchase 23",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1847,7 +1673,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 658,
                                 "y": 354,
                                 "size": 22
@@ -1856,8 +1682,6 @@
                     },
                     {
                         "name": "Purchase 24",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1868,7 +1692,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 685,
                                 "y": 354,
                                 "size": 22
@@ -1877,8 +1701,6 @@
                     },
                     {
                         "name": "Purchase 25",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1889,7 +1711,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 712,
                                 "y": 354,
                                 "size": 22
@@ -1898,8 +1720,6 @@
                     },
                     {
                         "name": "Purchase 26",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1910,7 +1730,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 739,
                                 "y": 354,
                                 "size": 22
@@ -1919,8 +1739,6 @@
                     },
                     {
                         "name": "Purchase 27",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1931,7 +1749,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 766,
                                 "y": 354,
                                 "size": 22
@@ -1940,8 +1758,6 @@
                     },
                     {
                         "name": "Purchase 28",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1952,7 +1768,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 793,
                                 "y": 354,
                                 "size": 22
@@ -1961,8 +1777,6 @@
                     },
                     {
                         "name": "Purchase 29",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1973,7 +1787,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 820,
                                 "y": 354,
                                 "size": 22
@@ -1982,8 +1796,6 @@
                     },
                     {
                         "name": "Purchase 30",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -1994,7 +1806,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 847,
                                 "y": 354,
                                 "size": 22
@@ -2003,8 +1815,6 @@
                     },
                     {
                         "name": "Purchase 31",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2015,7 +1825,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 874,
                                 "y": 354,
                                 "size": 22
@@ -2024,8 +1834,6 @@
                     },
                     {
                         "name": "Purchase 32",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2036,7 +1844,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 901,
                                 "y": 354,
                                 "size": 22
@@ -2053,8 +1861,6 @@
                 "children": [
                     {
                         "name": "Purchase 1",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2065,7 +1871,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 64,
                                 "y": 447,
                                 "size": 22
@@ -2074,8 +1880,6 @@
                     },
                     {
                         "name": "Purchase 2",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2086,7 +1890,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 91,
                                 "y": 447,
                                 "size": 22
@@ -2095,8 +1899,6 @@
                     },
                     {
                         "name": "Purchase 3",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2107,7 +1909,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 118,
                                 "y": 447,
                                 "size": 22
@@ -2116,8 +1918,6 @@
                     },
                     {
                         "name": "Purchase 4",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2128,7 +1928,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 145,
                                 "y": 447,
                                 "size": 22
@@ -2137,8 +1937,6 @@
                     },
                     {
                         "name": "Purchase 5",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2149,7 +1947,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 172,
                                 "y": 447,
                                 "size": 22
@@ -2158,8 +1956,6 @@
                     },
                     {
                         "name": "Purchase 6",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2170,7 +1966,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 199,
                                 "y": 447,
                                 "size": 22
@@ -2179,8 +1975,6 @@
                     },
                     {
                         "name": "Purchase 7",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2191,7 +1985,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 226,
                                 "y": 447,
                                 "size": 22
@@ -2200,8 +1994,6 @@
                     },
                     {
                         "name": "Purchase 8",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2212,7 +2004,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 253,
                                 "y": 447,
                                 "size": 22
@@ -2221,8 +2013,6 @@
                     },
                     {
                         "name": "Purchase 9",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2233,7 +2023,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 280,
                                 "y": 447,
                                 "size": 22
@@ -2242,8 +2032,6 @@
                     },
                     {
                         "name": "Purchase 10",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2254,7 +2042,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 307,
                                 "y": 447,
                                 "size": 22
@@ -2263,8 +2051,6 @@
                     },
                     {
                         "name": "Purchase 11",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2275,7 +2061,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 334,
                                 "y": 447,
                                 "size": 22
@@ -2284,8 +2070,6 @@
                     },
                     {
                         "name": "Purchase 12",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2296,7 +2080,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 361,
                                 "y": 447,
                                 "size": 22
@@ -2305,8 +2089,6 @@
                     },
                     {
                         "name": "Purchase 13",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2317,7 +2099,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 388,
                                 "y": 447,
                                 "size": 22
@@ -2326,8 +2108,6 @@
                     },
                     {
                         "name": "Purchase 14",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2338,7 +2118,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 415,
                                 "y": 447,
                                 "size": 22
@@ -2347,8 +2127,6 @@
                     },
                     {
                         "name": "Purchase 15",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2359,7 +2137,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 442,
                                 "y": 447,
                                 "size": 22
@@ -2368,8 +2146,6 @@
                     },
                     {
                         "name": "Purchase 16",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2380,7 +2156,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 469,
                                 "y": 447,
                                 "size": 22
@@ -2389,8 +2165,6 @@
                     },
                     {
                         "name": "Purchase 17",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2401,7 +2175,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 496,
                                 "y": 447,
                                 "size": 22
@@ -2410,8 +2184,6 @@
                     },
                     {
                         "name": "Purchase 18",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2422,7 +2194,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 523,
                                 "y": 447,
                                 "size": 22
@@ -2431,8 +2203,6 @@
                     },
                     {
                         "name": "Purchase 19",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2443,7 +2213,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 550,
                                 "y": 447,
                                 "size": 22
@@ -2452,8 +2222,6 @@
                     },
                     {
                         "name": "Purchase 20",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2464,7 +2232,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 577,
                                 "y": 447,
                                 "size": 22
@@ -2473,8 +2241,6 @@
                     },
                     {
                         "name": "Purchase 21",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2485,7 +2251,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 604,
                                 "y": 447,
                                 "size": 22
@@ -2494,8 +2260,6 @@
                     },
                     {
                         "name": "Purchase 22",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2506,7 +2270,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 631,
                                 "y": 447,
                                 "size": 22
@@ -2515,8 +2279,6 @@
                     },
                     {
                         "name": "Purchase 23",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2527,7 +2289,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 658,
                                 "y": 447,
                                 "size": 22
@@ -2536,8 +2298,6 @@
                     },
                     {
                         "name": "Purchase 24",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2548,7 +2308,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 685,
                                 "y": 447,
                                 "size": 22
@@ -2557,8 +2317,6 @@
                     },
                     {
                         "name": "Purchase 25",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2569,7 +2327,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 712,
                                 "y": 447,
                                 "size": 22
@@ -2578,8 +2336,6 @@
                     },
                     {
                         "name": "Purchase 26",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2590,7 +2346,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 739,
                                 "y": 447,
                                 "size": 22
@@ -2599,8 +2355,6 @@
                     },
                     {
                         "name": "Purchase 27",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2611,7 +2365,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 766,
                                 "y": 447,
                                 "size": 22
@@ -2620,8 +2374,6 @@
                     },
                     {
                         "name": "Purchase 28",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2632,7 +2384,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 793,
                                 "y": 447,
                                 "size": 22
@@ -2641,8 +2393,6 @@
                     },
                     {
                         "name": "Purchase 29",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2653,7 +2403,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 820,
                                 "y": 447,
                                 "size": 22
@@ -2662,8 +2412,6 @@
                     },
                     {
                         "name": "Purchase 30",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2674,7 +2422,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 847,
                                 "y": 447,
                                 "size": 22
@@ -2683,8 +2431,6 @@
                     },
                     {
                         "name": "Purchase 31",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2695,7 +2441,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 874,
                                 "y": 447,
                                 "size": 22
@@ -2704,8 +2450,6 @@
                     },
                     {
                         "name": "Purchase 32",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
                         "sections": [
                             {
                                 "item_count": 1,
@@ -2716,7 +2460,7 @@
                         ],
                         "map_locations": [
                             {
-                                "map": "Overworld",
+                                "map": "Unfair Flips",
                                 "x": 901,
                                 "y": 447,
                                 "size": 22

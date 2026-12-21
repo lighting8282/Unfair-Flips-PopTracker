@@ -2,13 +2,13 @@
     "tabbed_maps_horizontal": {
         "type": "tabbed",
         "tabs": [
-            {"title": "Overworld", "content": {"type": "map", "maps": ["Overworld"]}}
+            {"title": "Unfair Flips", "content": {"type": "map", "maps": ["Unfair Flips"]}}
         ]
     },
     "tabbed_maps_vertical": {
         "type": "tabbed",
         "tabs": [
-            {"title": "Overworld", "content": {"type": "map", "maps": ["Overworld"]}}
+            {"title": "Unfair Flips", "content": {"type": "map", "maps": ["Unfair Flips"]}}
         ]
     }
 }
