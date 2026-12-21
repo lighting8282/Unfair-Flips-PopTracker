@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "package_version": "0.0.5",
+      "download_url": "https://github.com/lighting8282/Unfair-Flips-PopTracker/releases/download/v0.0.5/Unfair-Flips-PopTracker-v0.0.5.zip",
+      "sha256": "70c074860af2e00607e5df653be8c875f6f83be3454f1fb0bcc52f2014ee5dce",
+      "changelog": [
+        "Crisp, pixel-perfect scaling for the map and item icons",
+        "Item icons keep their real shape and stay sharp",
+        "Items panel shows one \"Items\" header with all six items on a single row",
+        "Progression items count every copy received",
+        "Removed the Autofill Settings popup",
+        "Map tab renamed to \"Unfair Flips\"",
+        "Checks use PopTracker's default chest icons"
+      ]
+    },
+    {
       "package_version": "0.0.4",
       "download_url": "https://github.com/lighting8282/Unfair-Flips-PopTracker/releases/download/v0.0.4/Unfair-Flips-PopTracker-v0.0.4.zip",
       "sha256": "b36671f11eeb9d2029f8b59fd3c7056c82a1dc97a34a9165dc885fcec58851aa",
